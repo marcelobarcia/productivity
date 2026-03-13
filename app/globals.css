@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 48 20% 96%;
+  --foreground: 32 10% 12%;
+  --card: 48 25% 98%;
+  --border: 34 10% 45%;
+  --muted: 40 13% 90%;
+  --muted-foreground: 34 8% 34%;
+  --primary: 34 12% 16%;
+  --accent: 42 12% 86%;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  letter-spacing: 0.01em;
+}
+
+.paper-grid {
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
